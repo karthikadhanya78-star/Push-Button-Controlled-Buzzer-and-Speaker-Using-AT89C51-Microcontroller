@@ -133,6 +133,8 @@ void main(void)
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
 
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/89277448-3cdd-4afa-8211-e61953db64d3" />
+
 ## Applications
 
 - Security alarm systems
